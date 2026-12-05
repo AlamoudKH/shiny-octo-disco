@@ -1,6 +1,6 @@
 # PanelAudit
 
-[![CI](https://github.com/khaledaabalkhail-max/shiny-octo-disco/actions/workflows/ci.yml/badge.svg)](https://github.com/khaledaabalkhail-max/shiny-octo-disco/actions/workflows/ci.yml)
+[![CI](https://github.com/AlamoudKH/shiny-octo-disco/actions/workflows/ci.yml/badge.svg)](https://github.com/AlamoudKH/shiny-octo-disco/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 PanelAudit checks the structure and selected values of panel datasets: records that identify an entity, such as a firm, at an integer time period. It provides a Python library and a command-line tool, with no runtime dependencies.
@@ -14,7 +14,7 @@ Version **0.1.0** is an initial implementation. It was created from scratch with
 Python 3.10 or later is required. Install from this repository:
 
 ```sh
-git clone https://github.com/khaledaabalkhail-max/shiny-octo-disco.git
+git clone https://github.com/AlamoudKH/shiny-octo-disco.git
 cd shiny-octo-disco
 python -m venv .venv
 source .venv/bin/activate

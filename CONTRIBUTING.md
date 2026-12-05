@@ -4,7 +4,7 @@ Thank you for considering a contribution. PanelAudit is an early-stage project, 
 
 ## Report a problem or propose a change
 
-Open an [issue](https://github.com/khaledaabalkhail-max/shiny-octo-disco/issues) with the expected behavior, actual behavior, Python version, and the smallest example that demonstrates the problem. Include the command used and relevant report fields when helpful.
+Open an [issue](https://github.com/AlamoudKH/shiny-octo-disco/issues) with the expected behavior, actual behavior, Python version, and the smallest example that demonstrates the problem. Include the command used and relevant report fields when helpful.
 
 Use synthetic or already-public data. Do not attach private research datasets, credentials, or personally identifiable records. For security issues, follow [SECURITY.md](SECURITY.md).
 
