@@ -28,8 +28,8 @@ dev = ["ruff==0.14.10", "build==1.3.0", "twine==6.2.0"]
 panelaudit = "panelaudit.cli:main"
 
 [project.urls]
-Repository = "https://github.com/KhaledAIMA/shiny-octo-disco"
-Issues = "https://github.com/KhaledAIMA/shiny-octo-disco/issues"
+Repository = "https://github.com/khaledaabalkhail-max/shiny-octo-disco"
+Issues = "https://github.com/khaledaabalkhail-max/shiny-octo-disco/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
