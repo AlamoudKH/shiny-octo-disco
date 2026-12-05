@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panelaudit"
+version = "0.1.0"
+description = "Local, reproducible quality checks for entity-period panel datasets"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "PanelAudit contributors"}]
+keywords = ["panel-data", "data-quality", "research", "csv", "audit"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff==0.14.10", "build==1.3.0", "twine==6.2.0"]
+
+[project.scripts]
+panelaudit = "panelaudit.cli:main"
+
+[project.urls]
+Repository = "https://github.com/KhaledAIMA/shiny-octo-disco"
+Issues = "https://github.com/KhaledAIMA/shiny-octo-disco/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]

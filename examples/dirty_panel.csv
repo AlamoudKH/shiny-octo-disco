@@ -1,0 +1,8 @@
+firm,year,revenue,sector
+Aster,2020,100.0,services
+Aster,2020,101.0,services
+Aster,2022,,services
+Birch,2020,80.0,manufacturing
+Birch,2021,not-a-number,manufacturing
+Birch,2022,91.0,manufacturing
+,2021,50.0,services

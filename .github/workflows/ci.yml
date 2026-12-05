@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install package and development tools
+        run: python -m pip install -e '.[dev]'
+      - name: Unit and CLI tests
+        run: python -m unittest discover -s tests -v
+      - name: Lint and formatting
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Build distributions
+        run: python -m build
+      - name: Validate distribution metadata
+        run: python -m twine check dist/*
+      - name: Test installed wheel outside source tree
+        run: |
+          python -m venv /tmp/panelaudit-wheel
+          /tmp/panelaudit-wheel/bin/python -m pip install dist/*.whl
+          cd /tmp
+          /tmp/panelaudit-wheel/bin/panelaudit "$GITHUB_WORKSPACE/examples/clean_panel.csv" --entity firm --period year --numeric revenue --strict
